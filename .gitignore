@@ -9,7 +9,6 @@ smartlp-watch.json
 decision-log.json
 sol-pending.json
 state.json
-smart-lp/wallets.txt
 .enc*
 user-config.backup*
 pnl-ledger.json
